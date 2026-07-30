@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jopers Leather | Chaquetas de Cuero Colombiano de Exportación</title>
+    
+    <!-- Fuentes tipográficas de lujo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- ==========================================================
+       HEADER Y NAVEGACIÓN
+       ========================================================== -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="index.html" class="brand-logo">Jopers <span>Leather</span></a>
+            
+            <n<nav>
+    <ul class="nav-links">
+        <li><a href="#catalogo">Colección</a></li>
+        <li><a href="#exportacion">Exportación</a></li>
+        <li><a href="#nosotros">Historia</a></li>
+        <!-- ID necesario para que main.js actualice dinámicamente el botón -->
+        <li id="authNavItem"><a href="login.html" class="btn-secondary" style="padding: 0.4rem 1rem;">Ingresar</a></li>
+    </ul>
+</nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==========================================================
+           HERO SECTION / BANNER PRINCIPAL
+           ========================================================== -->
+        <section class="hero">
+            <div class="hero-content">
+                <span class="hero-tag">Hecho en Colombia • Calidad de Exportación</span>
+                <h1>Elegancia Artesanal en Cuero sin fronteras</h1>
+                <p>Diseño contemporáneo y marroquinería de alta gama elaborada por artesanos colombianos para el mercado nacional e internacional.</p>
+                <div style="display: flex; gap: 1rem; justify-content: center;">
+                    <a href="#catalogo" class="btn-primary">Ver Colección</a>
+                    <a href="#exportacion" class="btn-secondary">Exportaciones</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================================
+           SECCIÓN CATÁLOGO DE PRODUCTOS
+           ========================================================== -->
+        <section class="products-section" id="catalogo">
+            <div class="section-header">
+                <h2>Colección Destacada</h2>
+                <p style="color: var(--text-muted); margin-top: 0.5rem;">Chaquetas seleccionadas en cuero 100% colombiano</p>
+            </div>
+
+            <!-- Contenedor donde se cargarán dinámicamente los productos desde Node.js/JS -->
+            <d0iv class="product-grid" id="productGrid">
+                
+                <!-- Tarjeta de Ejemplo (Estructura estática de muestra) -->
+                <article class="product-card">
+                    <div class="product-image">
+                        <span>Imagen Chaqueta Cognac</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Chaqueta Biker 'Bogotá' Cognac</h3>
+                        <p class="product-price">$380 USD</p>
+                        <button class="btn-primary btn-full">Ver Detalles</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <span>Imagen Chaqueta Carbón</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Chaqueta Aviador 'Andes' Negra</h3>
+                        <p class="product-price">$420 USD</p>
+                        <button class="btn-primary btn-full">Ver Detalles</button>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <span>Imagen Chaqueta Miel</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Chaqueta Clásica 'Suela' Miel</h3>
+                        <p class="product-price">$350 USD</p>
+                        <button class="btn-primary btn-full">Ver Detalles</button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ==========================================================
+           SECCIÓN SOBRE EXPORTACIÓN / NOSOTROS
+           ========================================================== -->
+        <section class="hero" id="exportacion" style="background: var(--bg-card); border-top: 1px solid var(--border-color);">
+            <div class="hero-content">
+                <span class="hero-tag">Envíos Internacionales</span>
+                <h2>Comercialización Global</h2>
+                <p>Cumplimos con los estándares internacionales de manufactura y distribución. Llevamos la excelencia del cuero colombiano directamente a tu boutique o puerta en cualquier lugar del mundo.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==========================================================
+       FOOTER
+       ========================================================== -->
+    <footer style="background-color: var(--bg-dark); border-top: 1px solid var(--border-color); padding: 3rem 1.5rem; text-align: center; color: var(--text-muted); font-size: 0.9rem;">
+        <p class="brand-logo" style="margin-bottom: 1rem; font-size: 1.2rem;">Jopers <span>Leather</span></p>
+        <p>&copy; 2026 Jopers Leather. Todos los derechos reservados. Colombia.</p>
+    </footer>
+
+    <!-- Lógica JavaScript para sesión y cargar catálogo -->
+    <script src="js/main.js"></script>
+</body>
+</html>
